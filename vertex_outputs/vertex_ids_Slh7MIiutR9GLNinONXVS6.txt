@@ -1,0 +1,3 @@
+vertexId=40964160, inECount=4
+vertexId=40964248, inECount=10
+vertexId=40972368, inECount=7

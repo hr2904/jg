@@ -1,0 +1,8 @@
+
+=== Fetching data for __typeName: 'Slh7MIiutR9GLNinONXVS6' ===
+vertexId=40964160, inECount=4
+vertexId=40964248, inECount=10
+vertexId=40972368, inECount=7
+TOTAL inE().count for __typeName 'Slh7MIiutR9GLNinONXVS6' = 21
+Total vertices fetched = 3
+=====================================================
